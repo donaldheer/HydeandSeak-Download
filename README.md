@@ -4,6 +4,8 @@ A sneaking game for Windows, for one player or for up to eight friends together 
 
 **[Download Hyde and Seak for Windows](https://github.com/donaldheer/HydeandSeak-Download/releases/latest/download/HydeAndSeak-Setup.exe)** (about 176 MB)
 
+**Version 26, January 1, 2027. New: play together with up to eight friends.** [What changed](https://github.com/donaldheer/HydeandSeak-Download/releases/latest)
+
 ![The raccoon in the yard, with the Hyde on the left and the Seak on the right](yard.png)
 
 > **This game is gory.** A player who is caught three times is torn apart and eaten on screen, over and over, until you start a new game or quit. It is not meant for young children.
